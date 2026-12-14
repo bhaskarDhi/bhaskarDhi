@@ -45,7 +45,7 @@ I'm a **Software Developer & DevOps Engineer at [ASDMA](https://asdma.assam.gov.
 
 **DevOps & Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,terraform,githubactions,linux,nginx,git,kubernetes,helm,shell,vscode" alt="DevOps" />
+  <img src="https://skillicons.dev/icons?i=docker,terraform,githubactions,linux,nginx,git,kubernetes,vscode" alt="DevOps" />
 </p>
 
 ---
